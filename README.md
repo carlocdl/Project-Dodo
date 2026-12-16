@@ -59,7 +59,7 @@ Flujo general: **Red simulada → Captura de tráfico → Procesamiento → Mode
 
 | Nombre | Usuario de GitHub |
 |---|---|
-| Lopez Acosta Jesus Martin | @ReizCookie] |
+| Lopez Acosta Jesus Martin | @jmartinla] |
 | Cota Diaz De Leon Carlo | @carlocdl] |
 | Zazueta Bojorquez Angel Everardo | @AngelZ-19] |
 
